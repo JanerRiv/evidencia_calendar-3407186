@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--menu responsive flex-->
+    <div class="main-header">
+        <div class="main-header__container">
+            <div class="main-header__logo">
+                Calendario de Eventos
+            </div>
+            <!--menu hamburguesa: toggle menu: se muestra en break points <=500px -->
+            <button class="main-header__toggle" id="menu-toggle">
+                <div class="main-header__bar"></div>
+                <div class="main-header__bar"></div>
+                <div class="main-header__bar"></div>
+            </button>
+            <!--menu principal: se muestra en breakpoints > 500px -->
+            <div class="main-nav" id="main-nav">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item">
+                        <a href="#" class="main-nav__link">Buscar</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a href="#" class="main-nav__link">Ayuda</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a href="#" class="main-nav__link">Configuración</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+
+
+    <!--calendar-->
+    <div class="container">
+        <div class="month">
+            <h2 class="month__name">
+                June
+            </h2>
+        </div>
+        <div class="days">
+            <div class="days__itmes">Mon</div>
+            <div class="days__itmes">Tues</div>
+            <div class="days__itmes">Wed</div>
+            <div class="days__itmes">Thu</div>
+            <div class="days__itmes">Fri</div>
+            <div class="days__itmes">Sat</div>
+            <div class="days__itmes">Sun</div>
+        </div>
+            <div class="schedule">
+                <div class="schedule__day">1</div>
+                <div class="schedule__day">2</div>
+                <div class="schedule__day">3</div>
+                <div class="schedule__day">4 <h2 class="titles__events">corpos christi</h2> </div>
+                <div class="schedule__day">5 </div>
+                <div class="schedule__day">6</div>
+                <div class="schedule__day">7</div>
+                <div class="schedule__day">8<h2 class="titles__events">corpos christi</h2></div>
+                <div class="schedule__day">9</div>
+                <div class="schedule__day">10</div>
+                <div class="schedule__day">11</div>
+                <div class="schedule__day">12</div>
+                <div class="schedule__day">13</div>
+                <div class="schedule__day">14</div>
+                <div class="schedule__day">15<h2 class="titles__events">sagrado corazon</h2></div>
+                <div class="schedule__day">16</div>
+                <div class="schedule__day">17</div>
+                <div class="schedule__day">18</div>
+                <div class="schedule__day">19</div>
+                <div class="schedule__day">20</div>
+                <div class="schedule__day">21<h2 class="titles__events">cumpleaños camila</h2></div>
+                <div class="schedule__day">22</div>
+                <div class="schedule__day">23</div>
+                <div class="schedule__day">24</div>
+                <div class="schedule__day">25</div>
+                <div class="schedule__day">26</div>
+                <div class="schedule__day">27</div>
+                <div class="schedule__day">28</div>
+                <div class="schedule__day">29</div>
+                <div class="schedule__day">30</div>
+                
+            </div>    
+    </div>
+    <!--script para controlar el link-->
+    <script>
+
+        const menutoggle =  document.getElementById('menu-toggle');
+        const mainnav = document.getElementById('main-nav');
+        /*añadir el evento click y su funcionamiento*/
+        menutoggle.addEventListener("click",()=>{
+            mainnav.classList.toggle("main-nav__open")
+        })
+
+    </script>
+</body>
+</html>
