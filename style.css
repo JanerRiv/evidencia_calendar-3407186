@@ -1,9 +1,19 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*
+    PALETA DE COLORES - JUNIO
+    --morado-noche:    #1e1b4b   fondo oscuro, textos fuertes
+    --indigo-fuerte:   #4338ca   color principal
+    --indigo-medio:    #6366f1   botones, logo, título mes
+    --azul-acento:     #38bdf8   detalles, hover, línea tarjeta
+    --gris-frio:       #f1f5f9   fondo del body
+    --blanco:          #ffffff   fondo calendario y header
+    --gris-texto:      #334155   texto general
+*/
 
 body{
     font-family: "Montserrat", sans-serif;
-    background-color: #f5f7fa;
+    background-color: #f1f5f9; /* gris-frio: fondo general */
     padding: 90px 0 60px 0;
 }
 
@@ -11,16 +21,15 @@ body{
 .container{
     width: 90%;
     margin: 0 auto;
-    background-color: white;
+    background-color: #ffffff; /* blanco: fondo del calendario */
     max-width: 1200px;
-    box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 20px rgba(67, 56, 202, 0.12); /* sombra indigo */
     border-radius: 10px;
 }
 
-
 .month__name{
     text-align: center;
-    color: #b928e6;
+    color: #4338ca; /* indigo-fuerte: título del mes */
     font-weight: 400;
     padding: 30px 0;
 }
@@ -28,33 +37,34 @@ body{
 .days{
     display: grid;
     grid-template-columns: repeat(7, 1fr);
-    /*centrado*/
     place-items: center;
     height: 70px;
-    border-bottom:1px solid #2d4af11f ;
-    border-top:1px solid #a6a8b31f ;
-    color: #515151;
+    border-bottom: 1px solid #6366f13a; /* indigo-medio: línea inferior */
+    border-top: 1px solid #6366f11f;    /* indigo-medio: línea superior */
+    color: #4338ca; /* indigo-fuerte: texto Mon Tues Wed... */
 }
 
 .schedule{
     display: grid;
     grid-template-columns: repeat(7,1fr);
-    grid-auto-rows: 120px ;/*alto de cadfa fila*/
+    grid-auto-rows: 120px;
 }
+
 .schedule__day{
-    border-bottom: 1px solid #2d4af11f;
-    border-right: 1px solid #2d4af11f;
+    position: relative;
+    border-bottom: 1px solid #6366f11f; /* indigo-medio: cuadrícula horizontal */
+    border-right: 1px solid #6366f11f;  /* indigo-medio: cuadrícula vertical */
     padding: 14px 20px;
-    color: #515151;
-}   
+    color: #334155; /* gris-texto: números de los días */
+}
 
 /*FIN ESTILOS DE CALENDARIO*/
 
 /**ESTILOS DE LA NAVEGACION GLOBAL "MENU"**/
 
 .main-header{
-    background-color: #fff;
-    box-shadow:0 2px 10px rgba(0,0,0, 0.05) ;
+    background-color: #1e1b4b; /* morado-noche: fondo del header */
+    box-shadow: 0 2px 10px rgba(30, 27, 75, 0.3);
     position: fixed;
     top: 0;
     left: 0;
@@ -65,7 +75,7 @@ body{
     width: 90%;
     max-width: 1200px;
     margin: 0 auto;
-    height: 70px; 
+    height: 70px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -73,30 +83,30 @@ body{
 
 .main-header__logo{
     font-weight: 600;
-    color: #51565d;
+    color: #ffffff; /* blanco: logo sobre fondo oscuro */
 }
 
 .main-nav__list{
     display: flex;
-    gap:    30px;
+    gap: 30px;
     list-style: none;
     margin: 0;
     padding: 0;
 }
+
 .main-nav__link{
     text-decoration: none;
-    color: #51565d;
+    color: #a5b4fc; /* indigo claro: links del menú sobre fondo oscuro */
     font-size: 0.95rem;
 }
 
 .main-nav__link:hover{
-    color: black;
+    color: #38bdf8; /* azul-acento: hover de links */
 }
 
 .main-header__toggle{
     display: none;
-    /*display: flex;*/
-    flex-direction:column;
+    flex-direction: column;
     justify-content: space-between;
     width: 25px;
     height: 18px;
@@ -105,44 +115,46 @@ body{
     padding: 0;
 }
 
-
 .main-header__bar{
     width: 100%;
     height: 3px;
-    background-color: #579dff;
+    background-color: #38bdf8; /* azul-acento: barras hamburguesa */
     border-radius: 2px;
 }
-
 
 /*fin navegacion*/
 
 /*Eventos en el calendario*/
 
 .titles__events{
-    border: 1px solid #579dff;
-    background-color: green;
-    border-radius:5px ;
+    border: none;
+    background-color: #4338ca; /* indigo-fuerte: fondo botón evento */
+    border-radius: 5px;
     text-align: center;
-    color: white;
-    width: 30%px;
+    color: #ffffff; /* blanco: texto del botón */
+    width: fit-content;
     height: 40%;
     font-size: small;
+    cursor: pointer;
+    padding: 3px 7px;
 }
-/*media query: adaptacion de un estilo a un breakpoint determinado */
-@media screen  and (max-width: 500px){
-    
-    /*calendario*/
+
+.titles__events:hover{
+    background-color: #38bdf8; /* azul-acento: hover del botón */
+    color: #1e1b4b; /* morado-noche: texto en hover */
+}
+
+/*media query*/
+@media screen and (max-width: 500px){
+
     .container{
         width: 96%;
     }
 
     .schedule__day{
-        padding: 7px 5px ;
-
+        padding: 7px 5px;
     }
 
-
-    /* menu */
     .main-header__container{
         width: 96%;
     }
@@ -150,20 +162,21 @@ body{
     .main-header__toggle{
         display: flex;
     }
+
     .main-nav{
         position: absolute;
         top: 70px;
         left: 0;
-        background-color: white;
+        background-color: #1e1b4b; /* morado-noche: fondo menú móvil */
         width: 100%;
-        box-shadow: 0 10px 10px rgba(0,0,0, 0.05);
+        box-shadow: 0 10px 10px rgba(30, 27, 75, 0.2);
         max-height: 0;
         overflow: hidden;
     }
 
     .main-nav__item{
         width: 100%;
-        border-top: 1px solid #a6a8b31f;
+        border-top: 1px solid #6366f12f; /* indigo-medio: separador móvil */
     }
 
     .main-nav__list{
@@ -171,20 +184,71 @@ body{
         gap: 0;
         width: 100%;
     }
+
     .main-nav__link{
         display: block;
         padding: 15px 20px;
         width: 100%;
     }
-    
-    /*clase activa que se va añadir al nav
-     mediante javascrpt cuando se ejecute el evento ""presionar boton*/
-    
-     .main-nav__open{
+
+    .main-nav__open{
         max-height: 200px;
-     }
-
-
+    }
 }
 
+/*detalle oculto*/
+.evento-info{
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 220px;
+    padding: 12px;
+    background: #ffffff; /* blanco: fondo tarjeta evento */
+    border-radius: 10px;
+    border-left: 3px solid #38bdf8; /* azul-acento: línea decorativa izquierda */
+    box-shadow: 0 4px 20px rgba(67, 56, 202, 0.18); /* sombra indigo */
+    z-index: 1000;
+    font-size: 0.85rem;
+    color: #334155; /* gris-texto: texto dentro de la tarjeta */
+}
+.evento-info--izquierda{
+    left: auto;
+    right: 100px; /* se abre hacia la izquierda */
+}
+.evento-info--29{
+    left: 155px;
+    right: 0 auto;
+    top: -170px; /* sube la tarjeta por encima del botón */
+}
+.evento-info h2{
+    color: #4338ca; /* indigo-fuerte: título dentro de la tarjeta */
+    font-size: 1rem;
+    margin: 0 0 6px 0;
+}
 
+.evento-info img{
+    width: 100%;
+    border-radius: 5px;
+}
+
+.cerrar{
+    float: right;
+    background: none;
+    border: none;
+    color: #4338ca; /* indigo-fuerte */
+    font-size: 1rem;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.cerrar:hover{
+    color: #38bdf8; /* azul-acento */
+}
+
+.evento-info-img{
+    width: 80%;
+    border-radius: 5px;
+    height: auto; 
+    object-fit: contain; 
+}

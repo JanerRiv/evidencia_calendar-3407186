@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
     <!--menu responsive flex-->
@@ -23,13 +24,13 @@
             <div class="main-nav" id="main-nav">
                 <ul class="main-nav__list">
                     <li class="main-nav__item">
-                        <a href="#" class="main-nav__link">Buscar</a>
+                        <a href="#" class="main-nav__link"><i class="fa-solid fa-magnifying-glass"></i>Buscar</a>
                     </li>
                     <li class="main-nav__item">
-                        <a href="#" class="main-nav__link">Ayuda</a>
+                        <a href="#" class="main-nav__link"><i class="fa-solid fa-circle-question"></i>Ayuda</a>
                     </li>
                     <li class="main-nav__item">
-                        <a href="#" class="main-nav__link">Configuración</a>
+                        <a href="#" class="main-nav__link"><i class="fa-solid fa-gear"></i>Configuración</a>
                     </li>
                 </ul>
             </div>
@@ -62,24 +63,84 @@
                 <div class="schedule__day">1</div>
                 <div class="schedule__day">2</div>
                 <div class="schedule__day">3</div>
-                <div class="schedule__day">4 <h2 class="titles__events">corpos christi</h2> </div>
+
+                <div class="schedule__day">4 <br>
+                    <button class="titles__events">
+                        corpos christi
+                    </button>
+                    <div class="evento-info">
+                        <button class="cerrar">✕</button>
+                        <h2>Corpus Christi</h2>
+                        <p>Festividad católica que celebra la presencia real de Jesucristo en la Eucaristía. Es feriado nacional en Colombia.</p>
+                        <img class="evento-info-img" src="img/corpos.avif" alt=" ">
+                    </div>
+                </div>
+
                 <div class="schedule__day">5 </div>
                 <div class="schedule__day">6</div>
                 <div class="schedule__day">7</div>
-                <div class="schedule__day">8<h2 class="titles__events">corpos christi</h2></div>
+
+                <div class="schedule__day">8 <br>
+                    <button class="titles__events">
+                        corpos christi
+                    </button>
+                    <div class="evento-info">
+                        <button class="cerrar">✕</button>
+                        <h2>Corpus Christi</h2>
+                        <p>Festividad católica que celebra la presencia real de Jesucristo en la Eucaristía. Es feriado nacional en Colombia.</p>
+                        <img class="evento-info-img" src="img/camina.avif" alt="Cumpleaños Janer">
+                    </div>
+                </div>
+
                 <div class="schedule__day">9</div>
-                <div class="schedule__day">10</div>
+                
+                <div class="schedule__day">10 <br> 
+                    <button class="titles__events">
+                        cumpleaños janer
+                    </button>                    
+                    <div class="evento-info">
+                        <button class="cerrar">✕</button>
+                        <h2>Cumpleaños Janer</h2>
+                        <p>Celebración de cumpleaños junto a familiares y amigos.</p>
+                        <img class="evento-info-img" src="img/cumple.avif" alt="Cumpleaños Janer">
+                    </div>
+                </div>
+
                 <div class="schedule__day">11</div>
                 <div class="schedule__day">12</div>
                 <div class="schedule__day">13</div>
                 <div class="schedule__day">14</div>
-                <div class="schedule__day">15<h2 class="titles__events">sagrado corazon</h2></div>
+                <div class="schedule__day">15 <br>
+
+                    <button class="titles__events">
+                        sagrado corazon
+                    </button>                    
+                    <div class="evento-info">
+                        <button class="cerrar">✕</button>
+                        <h2>Sagrado Corazón de Jesús</h2>
+                        <p>Festividad católica en honor al Sagrado Corazón de Jesús. Feriado nacional en Colombia, celebrado 19 días después de Pentecostés.</p>
+                        <img class="evento-info-img" src="img/corazom.avif" alt="Cumpleaños Janer">
+                    </div>
+                </div>
+               
                 <div class="schedule__day">16</div>
                 <div class="schedule__day">17</div>
                 <div class="schedule__day">18</div>
                 <div class="schedule__day">19</div>
                 <div class="schedule__day">20</div>
-                <div class="schedule__day">21<h2 class="titles__events">cumpleaños camila</h2></div>
+
+                <div class="schedule__day">21 
+                    <button class="titles__events">
+                        día del padre
+                    </button>
+                    <div class="evento-info evento-info--izquierda">
+                        <button class="cerrar">✕</button>
+                        <h2>Día del Padre</h2>
+                        <p>Celebración especial para honrar a todos los padres. En Colombia se celebra el tercer domingo de junio.</p>
+                        <img class="evento-info-img" src="img/padre.avif" alt="Cumpleaños Janer">
+                    </div>
+                </div>
+
                 <div class="schedule__day">22</div>
                 <div class="schedule__day">23</div>
                 <div class="schedule__day">24</div>
@@ -87,7 +148,19 @@
                 <div class="schedule__day">26</div>
                 <div class="schedule__day">27</div>
                 <div class="schedule__day">28</div>
-                <div class="schedule__day">29</div>
+
+                <div class="schedule__day">29
+                    <button class="titles__events">
+                        San Pedro y San Pablo
+                    </button>
+                    <div class="evento-info evento-info--29">
+                        <button class="cerrar">✕</button>
+                        <h2>San Pedro y San Pablo</h2>
+                        <p>Festividad católica en honor a los apóstoles San Pedro y San Pablo. Feriado nacional en Colombia celebrado cada 29 de junio.</p>
+                        <img class="evento-info-img" src="img/pedro y juan.jpg" alt="Cumpleaños Janer">
+                    </div>
+                </div>
+               
                 <div class="schedule__day">30</div>
                 
             </div>    
@@ -102,6 +175,21 @@
             mainnav.classList.toggle("main-nav__open")
         })
 
+        const eventos = document.querySelectorAll(".titles__events");
+        eventos.forEach(evento => {
+        evento.addEventListener("click", () => {
+        const info = evento.nextElementSibling;
+        info.style.display =
+            info.style.display === "block"
+            ? "none"
+            : "block";});});
+
+        document.querySelectorAll(".cerrar").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        btn.parentElement.style.display = "none";
+        });
+        });
     </script>
 </body>
 </html>
